@@ -1,416 +1,401 @@
+/* Alto Vista Winery menu — lightweight, system fonts only, no external requests */
+:root {
+  --wine: #4a1420;
+  --wine-2: #6b1e2d;
+  --berry: #8c0034;
+  --gold: #f1cd3e;
+  --cream: #fdfbf6;
+  --sand: #f4ede2;
+  --ink: #2e2420;
+  --muted: #7a6a66;
+  --line: #e7ddd0;
+  --serif: "Playfair Display", Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
 body {
-    font-family: Arial, sans-serif;
-    margin: 0;
-    padding: 0;
-    background-image: url('images/backgrounddesign.png'); /* Replace 'your-background-image.jpg' with your actual image path */
-    background-size: cover; /* Ensures the background image covers the entire viewport */
-    background-repeat: no-repeat; /* Prevents the background image from repeating */
-    background-attachment: fixed; /* Ensures the background image stays fixed as the content scrolls */
-    background-position: center; /* Centers the background image */
-}
-
-header {
-    background-color: #ffffff;
-    color: #000000;
-    padding: 10px;
-    text-align: center;
-}
-
-header .container {
-    margin: 0 auto;
-    display: flex;
-    align-items: center;
-}
-
-header .header-logo {
-    width: 130px; /* Adjust width to maintain square shape */
-    height: 130px; /* Adjust height to maintain square shape */
-    margin-right: 20px; /* Adjust spacing */
-    object-fit: contain; /* Ensures the image covers the entire space */
-    border-radius: 0; /* Ensure no border radius */
-}
-
-header h1 {
-    margin: 0;
-    font-size: 24px;
-}
-
-main {
-    max-width: 800px;
-    margin: 20px auto;
-    padding: 20px;
-    background-color: #ffffff;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
-}
-
-.menu-section {
-    margin-bottom: 40px;
-}
-
-.menu-section h2 {
-    border-bottom: 2px solid #6D5F59;
-    padding-bottom: 10px;
-    color: #6D5F59;
-}
-
-.menu-item {
-    margin-bottom: 20px;
-    display: grid;
-    grid-template-areas:
-    'Image Name Price'
-    'Image Discription discription';
-    grid-template-columns: 105px auto 30px;
-    grid-template-rows: 25px auto;
-}
-
-.menu-item h3 {
-    margin: 0;
-    grid-area: Name;
-    justify-self: left;
-}
-
-.menu-item .price {
-    float: right;
-    color: #6D5F59;
-    font-weight: bold;
-    grid-area: Price;
-    justify-self: right;
-}
-
-.menu-item p {
-    margin: 5px 0 0 0;
-    color: #555;
-    grid-area: Discription;
-    justify-self: left;
-}
-
-.item-img {
-    grid-area: Image;
-    max-width: 100px; /* Adjust width to maintain square shape */
-    width: auto;
-    max-height: 100px; /* Adjust height to maintain square shape */
-    height: auto;
-    margin-right: 20px; /* Adjust spacing */
-    object-fit: contain; /* Ensures the image covers the entire space */
-    border-radius: 0; /* Ensure no border radius */
-    justify-self: left;
-}
-
-.reminder {
-    text-align: center;
-    font-weight: bold;
-    color: #6D5F59;
-}
-    
-footer {
-    background-color: #ffffff;
-    padding: 20px;
-    text-align: center;
-    margin-top: 40px;
-    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
-}
-
-.tripadvisor-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px; 
-}
-
-.tripadvisor-logo {
-    width: 75px; 
-    height: auto;
-    object-fit: contain;
-}
-
-.tripadvisor-container p {
-    margin: 0;
-    font-size: 16px;
-    color: #555;
-}
-
-.googlereview-logo {
-    width: 60px; 
-    height: 60px;
-    object-fit: contain;
-    Padding-Left: 15px;
-}
-
-.googlereview-container {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px; 
-}
-
-.googlereview-container p {
-    font-size: 16px;
-    color: #555;
-    Margin-Left: 5px;
-}
-
-.icons-container{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px; 
-}
-
-.facebook-logo {
-    width: 55px; 
-    height: 55px;
-    object-fit: fill;
-    Margin-Bottom: 2px;
-}
-
-.instagram-logo {
-    width: 65px; 
-    height: 65px;
-    object-fit: fill;
-}
-
-.google-form {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px; 
-}
-
-.google-form p {
-    font-size: 20px;
-    color: #555;
-}
-
-.side-note {
-    Color: #808080
-}
-
-ul {
-  list-style-type: none;
   margin: 0;
-  padding: 0;
-  overflow: hidden;
-  background-color: #ebe7e0;
+  font-family: var(--sans);
+  color: var(--ink);
+  background: var(--sand);
+  line-height: 1.45;
 }
 
-ul li {
-  float: left;
-}
+img { display: block; max-width: 100%; height: auto; }
 
-ul li a {
-  display: block;
-  color: black;
+a { color: inherit; }
+
+/* Header */
+.site-header {
+  background: var(--wine);
+  color: var(--cream);
   text-align: center;
-  padding: 14px 16px;
+  padding: 22px 16px 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
   text-decoration: none;
 }
 
-ul li a:hover {
-  background-color: #e3dfd8;
+.brand img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--cream);
+  padding: 4px;
+  object-fit: contain;
 }
 
+.brand-text { text-align: left; }
 
-.merch-img {
-    display: flex;
-    width: 150px;
-    height: auto;
-    justify-self: center;
-    border-radius: 0; /* Ensure no border radius */
+.brand-text small {
+  display: block;
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: var(--gold);
 }
 
-.merch-section h2 {
-    border-bottom: 2px solid #6D5F59;
-    padding-bottom: 10px;
-    color: #6D5F59;
+.brand-text h1 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 26px;
+  line-height: 1.1;
 }
 
-.merch-section p {
-    color: #6D5F59;
-    font-weight: bold;
-    margin-top: 0px;
-    text-align: center;
+.nav {
+  display: flex;
+  justify-content: center;
+  gap: 4px;
+  margin: 18px auto 0;
+  padding: 0;
+  list-style: none;
+  max-width: 640px;
 }
 
-.merch-section {
-    margin-bottom: 40px;
+.nav a {
+  display: block;
+  padding: 11px 14px 12px;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: .04em;
+  text-decoration: none;
+  color: #e9d6d9;
+  border-bottom: 3px solid transparent;
 }
 
-.merch-section h3 {
-    margin-top: 5px;
-    margin-bottom: 0px;
-    text-align: center;
-}
-.merch-section h4 {
-    margin-top: 0px;
-    margin-bottom: 0px;
-    text-align: center;
+.nav a:hover { color: var(--cream); }
+
+.nav a[aria-current="page"] {
+  color: var(--cream);
+  border-bottom-color: var(--gold);
 }
 
-#polo {
-    display: grid;
-    grid-template-areas:
-    'Header Header'
-    'item1 item2'
-    'item3 item4';
+/* Jump links to sections */
+.jump {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding: 10px 16px;
+  background: var(--cream);
+  border-bottom: 1px solid var(--line);
+  scrollbar-width: none;
 }
 
-#polo H2 {
-    grid-area: Header;
+.jump::-webkit-scrollbar { display: none; }
+
+.jump a {
+  flex: 0 0 auto;
+  padding: 6px 14px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--wine);
+  background: #fff;
 }
 
-#polo .item1 {
-    grid-area: item1;
+.jump a.festive {
+  background: var(--berry);
+  border-color: var(--berry);
+  color: #fff;
 }
 
-#polo .item2 {
-    grid-area: item2;
+/* Layout */
+main {
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 18px 14px 40px;
 }
 
-#polo .item3 {
-    grid-area: item3;
+.notice {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--wine);
 }
 
-#polo .item4 {
-    grid-area: item4;
+.notice .cards {
+  display: flex;
+  gap: 6px;
 }
 
-#tshirt {
-    display: grid;
-    grid-template-areas:
-    'Header Header'
-    'item1 item2'
-    'item3 item4';
+.notice .cards span {
+  padding: 3px 8px;
+  border-radius: 6px;
+  background: var(--sand);
+  font-size: 12px;
+  color: var(--ink);
 }
 
-#tshirt H2 {
-    grid-area: Header;
+.section {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 6px 18px 10px;
+  margin: 0 0 18px;
+  scroll-margin-top: 64px;
 }
 
-#tshirt .item1 {
-    grid-area: item1;
+.section h2 {
+  margin: 14px 0 4px;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 24px;
+  color: var(--wine);
 }
 
-#tshirt .item2 {
-    grid-area: item2;
+.section .sub {
+  margin: 0 0 6px;
+  font-size: 13px;
+  color: var(--muted);
 }
 
-#tshirt .item3 {
-    grid-area: item3;
+/* Menu items */
+.item {
+  display: grid;
+  grid-template-columns: 76px 1fr auto;
+  gap: 4px 14px;
+  align-items: start;
+  padding: 14px 0;
+  border-top: 1px solid var(--line);
 }
 
-#tshirt .item4 {
-    grid-area: item4;
+.section h2 + .item,
+.section .sub + .item { border-top: 0; }
+
+.item img,
+.item .ph {
+  grid-row: span 2;
+  width: 76px;
+  height: 76px;
+  border-radius: 12px;
+  object-fit: cover;
+  background: var(--sand);
 }
 
-#caps {
-    display: grid;
-    grid-template-areas:
-    'Header Header'
-    'item1 item2'
-    'item3 item4';
+.item .ph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--serif);
+  font-size: 26px;
+  color: var(--wine);
 }
 
-#caps H2 {
-    grid-area: Header;
+.item h3 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.2;
 }
 
-#caps .item1 {
-    grid-area: item1;
+.item .price {
+  font-weight: 700;
+  font-size: 16px;
+  color: var(--wine);
+  white-space: nowrap;
+  padding-top: 2px;
 }
 
-#caps .item2 {
-    grid-area: item2;
+.item p {
+  grid-column: 2 / 4;
+  margin: 0;
+  font-size: 14px;
+  color: var(--muted);
 }
 
-#caps .item3 {
-    grid-area: item3;
+.item .allergen {
+  display: block;
+  margin-top: 4px;
+  font-size: 12px;
+  color: #9a5b2b;
 }
 
-#caps .item4 {
-    grid-area: item4;
+/* Christmas special */
+.item.special {
+  position: relative;
+  scroll-margin-top: 64px;
+  margin: 10px -8px 6px;
+  padding: 16px 8px 14px;
+  border: 1px solid #e6c463;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #fff8e1 0%, #fff 60%);
 }
 
-#suv {
-    display: grid;
-    grid-template-areas:
-    'Header Header'
-    'item1 item2'
-    'item3 item4'
-    'item5 item6';
+.item.special + .item { border-top: 0; }
+
+.ribbon {
+  display: inline-block;
+  margin-bottom: 4px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--berry);
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: .08em;
+  text-transform: uppercase;
 }
 
-#suv H2 {
-    grid-area: Header;
+.ribbon::before { content: "\2605  "; color: var(--gold); }
+
+.item.special .ph {
+  background: #1f5130;
+  color: var(--gold);
 }
 
-#suv .item1 {
-    grid-area: item1;
+.reminder {
+  margin: 6px 0 8px;
+  padding: 12px;
+  border-radius: 12px;
+  background: var(--wine);
+  color: var(--cream);
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
 }
 
-#suv .item2 {
-    grid-area: item2;
+/* Merch grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  padding: 8px 0 12px;
 }
 
-#suv .item3 {
-    grid-area: item3;
+@media (min-width: 620px) {
+  .grid { grid-template-columns: repeat(3, 1fr); }
 }
 
-#suv .item4 {
-    grid-area: item4;
+.card {
+  text-align: center;
 }
 
-#suv .item5 {
-    grid-area: item5;
+.card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 12px;
+  background: var(--sand);
 }
 
-.cashless {
-    justify-self: center;
-    Font-Size: 35px;
-    grid-area: Word;
+.card h3 {
+  margin: 8px 0 0;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--muted);
 }
 
-.CL-section {
-    display: grid;
-     grid-template-areas:
-    'Word Word Word'
-    'Card1 Card2 Card3';
-    grid-template-columns: 33% 33% 33%;
+.card h4 {
+  margin: 2px 0 0;
+  font-family: var(--serif);
+  font-size: 16px;
+  font-weight: 600;
 }
 
-.MCCard {
-    justify-self: center;
-    width: 60%;
-    Height: auto;
-    grid-area: Card1;
+.card .price {
+  margin: 2px 0 0;
+  font-weight: 700;
+  color: var(--wine);
 }
 
-.DCCard {
-    justify-self: center;
-    width: 60%;
-    Height: auto;
-    grid-area: Card2;
+/* Socials */
+.links {
+  display: grid;
+  gap: 12px;
+  padding: 12px 0 14px;
 }
 
-.VCCard {
-    justify-self: center;
-    width: 60%;
-    Height: auto;
-    grid-area: Card3;
+.link {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: #fff;
+  text-decoration: none;
 }
-    
 
+.link:hover { border-color: var(--wine); }
 
+.link .icon {
+  flex: 0 0 44px;
+  height: 44px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-weight: 700;
+  font-size: 18px;
+}
 
+.link strong {
+  display: block;
+  font-size: 16px;
+  color: var(--wine);
+}
 
+.link span {
+  font-size: 13px;
+  color: var(--muted);
+}
 
+footer {
+  text-align: center;
+  font-size: 12px;
+  color: var(--muted);
+  padding: 4px 16px 28px;
+}
 
-
-
-
-
-
-
-
-
-
-
+@media (max-width: 380px) {
+  .item { grid-template-columns: 64px 1fr auto; }
+  .item img, .item .ph { width: 64px; height: 64px; }
+  .brand-text h1 { font-size: 22px; }
+  .nav a { padding: 10px 10px 11px; }
+}
